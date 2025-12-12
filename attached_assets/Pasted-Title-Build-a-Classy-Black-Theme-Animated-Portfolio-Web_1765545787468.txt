@@ -1,0 +1,126 @@
+Title: Build a Classy Black-Theme Animated Portfolio Website for Abhishek Sharma
+
+Prompt:
+
+Create a clean, modern, fully responsive portfolio website for Abhishek Sharma, a Product Manager | Fintech & AI Automation Specialist.
+Use a black / dark premium theme with neon accents (blue or purple). Add smooth animations, fade-ins, parallax, and micro-interactions.
+The website must look high-end, minimal, very classy, and load perfectly on mobile.
+
+Website Structure
+1. Hero Section
+
+Full-screen black background
+
+Minimal premium typography
+
+Text:
+
+“Abhishek Sharma”
+
+“Product Manager • Fintech & AI Automation Specialist”
+
+CTA Buttons:
+
+View My Work
+
+Explore AI Products
+
+Add subtle particle animation or moving gradient light.
+
+2. Major Achievements (Animated Showcase)
+
+Highlight only these key achievements (animate each card on scroll):
+
+Led development of an offline payments product (PaySe), selected by RBI among the top 6 innovations for the Regulatory Sandbox ✔️
+
+Built & scaled a D2C neo-banking app to 15,000+ downloads; drove 150+ loan cross-sells ✔️
+
+Onboarded 30+ pilot clients for AI Chroney and built the entire product from scratch ✔️
+
+Conducted nationwide training on PPI grievance redressal for RBI Ombudsman (2020) ✔️
+
+Received Spot Award at Nucleus Software for boosting digital visibility ✔️
+
+Founded Socioteria, incubated by Amity University; led 30 interns ✔️
+
+Each card should have hover-lift animation and neon glow.
+
+3. Work Experience (Clean Timeline Animation)
+
+Use a vertical animated timeline with these experiences (summarized):
+
+Founder — AI Chroney (2024–Present)
+Built AI assistant platform that automates sales, support & ops; onboarded 30+ pilot clients.
+
+Product Manager — Manipal Business Solutions (2022–2024)
+Built & launched D2C neo-banking app; scaled to 15k users; built credit score feature; boosted engagement by 30%.
+
+Senior Product Analyst — Nucleus Software (2018–2022)
+Built rural SHG app, KYC/AML system, regulatory compliance under PPI license.
+
+Digital Marketing Intern — LG Electronics (2017)
+SEO optimization & UI enhancements for e-commerce.
+
+4. AI Products Section (Interactive Cards)
+
+Include clickable glowing cards linking to separate pages:
+
+AI Chroney
+Conversational AI business assistant automating lead gen, support & operations.
+
+Other AI Experiments
+Showcase Placeholder for future tools.
+
+Each product page should have a modern layout with animations.
+
+5. About Section
+
+Short summary (auto-generate a polished version based on resume).
+
+6. Contact Section
+
+Email: abhikas2@gmail.com
+
+Mobile: +91-9810560800
+
+LinkedIn button
+
+Use glowing form fields + floating label animation.
+
+Design Requirements
+
+Premium black background (#000 or #0A0A0A)
+
+Neon blue or purple accents
+
+Smooth animations using GSAP, Framer Motion, or AOS
+
+Use Next.js or React + TailwindCSS
+
+Use an elegant font like Poppins, Inter, or Space Grotesk
+
+Mobile-first layout
+
+Add floating nav bar with blur glass effect.
+
+Bonus
+
+Add dark-mode glass morphism cards
+
+Add cursor glow effect
+
+Add scroll progress bar
+
+Add transition loader animation when navigating pages
+
+Output Required
+
+Full project structure
+
+All component files
+
+HTML/React/Tailwind code
+
+Assets folder
+
+Ready-to-run Replit project
